@@ -194,4 +194,6 @@ On each pull request to `main`, the pipeline:
 - Builds the backend Docker image to ensure the container can be built successfully.
 
 This helps catch style issues and Docker build failures before merging changes.
+Backend able to send mails <img width="1882" height="859" alt="image" src="https://github.com/user-attachments/assets/a910ac8c-8788-43d6-9aa3-3dbcc47084f6" />
+
 
